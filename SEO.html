@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Siti Rosidah Nurhanifah - SEO Professional</title>
+    <meta name="description" content="Professional portfolio of Siti Rosidah Nurhanifah - Junior SEO Professional with expertise in website optimization, keyword research, and organic traffic growth.">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #2d3748;
+            background-color: #f7fafc;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(135deg, #9CAF88, #7A8471);
+            color: white;
+            padding: 60px 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(124, 132, 113, 0.1);
+        }
+
+        .header-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        .profile-icon {
+            width: 120px;
+            height: 120px;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 50%;
+            margin: 0 auto 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 5px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .profile-icon i {
+            font-size: 48px;
+            color: white;
+        }
+
+        h1 {
+            font-size: 3rem;
+            font-weight: 900;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .subtitle {
+            font-size: 1.4rem;
+            font-weight: 600;
+            opacity: 0.95;
+            margin-bottom: 30px;
+        }
+
+        .contact-links {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            margin-top: 20px;
+        }
+
+        .contact-link {
+            color: white;
+            text-decoration: none;
+            font-size: 1.1rem;
+            font-weight: 600;
+            padding: 12px 25px;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 25px;
+            transition: all 0.3s ease;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .contact-link:hover {
+            background: rgba(255, 255, 255, 0.3);
+            transform: translateY(-2px);
+        }
+
+        /* Navigation */
+        nav {
+            background: #7A8471;
+            padding: 20px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .nav-links {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.1rem;
+            padding: 10px 20px;
+            border-radius: 20px;
+            transition: all 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            background: rgba(255, 255, 255, 0.2);
+            transform: translateY(-1px);
+        }
+
+        /* Sections */
+        .section {
+            padding: 80px 0;
+        }
+
+        .section-white {
+            background: white;
+        }
+
+        .section-sage {
+            background: #F4F6F1;
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            font-weight: 900;
+            text-align: center;
+            margin-bottom: 50px;
+            color: #7A8471;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 6px;
+            background: #9CAF88;
+            border-radius: 3px;
+        }
+
+        /* About Section */
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .about-image .profile-pic {
+            width: 200px;
+            height: 200px;
+            background: linear-gradient(135deg, #9CAF88, #7A8471);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto;
+            border: 8px solid #F4F6F1;
+        }
+
+        .about-image .profile-pic i {
+            font-size: 64px;
+            color: white;
+        }
+
+        .about-content h3 {
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: #7A8471;
+            margin-bottom: 20px;
+        }
+
+        .about-content p {
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+            color: #4a5568;
+            font-weight: 500;
+        }
+
+        /* Skills Section */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .skill-category {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            border: 4px solid #F4F6F1;
+            transition: all 0.3s ease;
+        }
+
+        .skill-category:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+        }
+
+        .skill-category h3 {
+            font-size: 1.4rem;
+            font-weight: 800;
+            color: #7A8471;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .skill-category h3 i {
+            color: #9CAF88;
+            font-size: 1.2rem;
+        }
+
+        .skill-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .skill-tag {
+            background: #9CAF88;
+            color: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+
+        /* Experience Section */
+        .experience-timeline {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .timeline-item {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            border-left: 8px solid #9CAF88;
+            transition: all 0.3s ease;
+        }
+
+        .timeline-item:hover {
+            transform: translateX(10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+        }
+
+        .timeline-date {
+            background: #7A8471;
+            color: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            display: inline-block;
+            font-weight: 700;
+            font-size: 0.9rem;
+            margin-bottom: 15px;
+        }
+
+        .timeline-title {
+            font-size: 1.6rem;
+            font-weight: 800;
+            color: #7A8471;
+            margin-bottom: 5px;
+        }
+
+        .timeline-company {
+            font-size: 1.2rem;
+            color: #9CAF88;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        .timeline-achievements {
+            list-style: none;
+            padding: 0;
+        }
+
+        .timeline-achievements li {
+            padding: 10px 0;
+            padding-left: 25px;
+            position: relative;
+            color: #4a5568;
+            font-weight: 500;
+        }
+
+        .timeline-achievements li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: #9CAF88;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        /* Education & Training */
+        .education-card, .training-card {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            border: 4px solid #F4F6F1;
+            transition: all 0.3s ease;
+        }
+
+        .education-card:hover, .training-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+        }
+
+        .education-card h3, .training-card h3 {
+            font-size: 1.6rem;
+            font-weight: 800;
+            color: #7A8471;
+            margin-bottom: 15px;
+        }
+
+        .education-card p, .training-provider {
+            color: #9CAF88;
+            font-weight: 700;
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+        }
+
+        .gpa {
+            background: #9CAF88;
+            color: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            display: inline-block;
+            font-weight: 700;
+            margin: 15px 0;
+        }
+
+        .training-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 30px;
+        }
+
+        .training-card ul {
+            list-style: none;
+            padding: 0;
+            margin-top: 20px;
+        }
+
+        .training-card li {
+            padding: 8px 0;
+            padding-left: 25px;
+            position: relative;
+            color: #4a5568;
+            font-weight: 500;
+        }
+
+        .training-card li::before {
+            content: '•';
+            position: absolute;
+            left: 0;
+            color: #9CAF88;
+            font-weight: bold;
+            font-size: 1.5rem;
+        }
+
+        /* Footer */
+        footer {
+            background: #7A8471;
+            color: white;
+            text-align: center;
+            padding: 40px 0;
+        }
+
+        footer p {
+            font-size: 1.1rem;
+            font-weight: 600;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2rem;
+            }
+
+            .subtitle {
+                font-size: 1.1rem;
+            }
+
+            .about-grid {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .nav-links {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            .contact-links {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .skills-grid, .training-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="profile-icon">
+                    <i class="fas fa-search"></i>
+                </div>
+                <h1>Siti Rosidah Nurhanifah</h1>
+                <p class="subtitle">Junior SEO Professional</p>
+                <div class="contact-links">
+                    <a href="mailto:sitirosidah0803@email.com" class="contact-link">
+                        <i class="fas fa-envelope"></i> Email
+                    </a>
+                    <a href="https://linkedin.com/in/sitirosidahnurhanifah" class="contact-link">
+                        <i class="fab fa-linkedin"></i> LinkedIn
+                    </a>
+                    <a href="tel:+628507890102" class="contact-link">
+                        <i class="fas fa-phone"></i> Phone
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <nav>
+        <div class="container">
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#training">Training</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="about" class="section section-white">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-grid">
+                <div class="about-image">
+                    <div class="profile-pic">
+                        <i class="fas fa-search"></i>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <h3>Professional Summary</h3>
+                    <p>Junior SEO Professional with technical expertise in HTML, CSS, and JavaScript for website optimization. Proven track record in analyzing SEO performance, conducting in-depth keyword research, and implementing strategies that increase organic traffic.</p>
+                    
+                    <p>Experienced in using Google Search Console, Google Analytics, Yoast SEO, Ubersuggest, and Google Trends for comprehensive analysis and SEO strategy development. Skilled in technical SEO audits, on-page and off-page optimization, and data-driven content optimization.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section section-sage">
+        <div class="container">
+            <h2 class="section-title">Skills & Expertise</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3><i class="fas fa-search"></i> SEO Tools</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Google Analytics</span>
+                        <span class="skill-tag">Google Search Console</span>
+                        <span class="skill-tag">Yoast SEO</span>
+                        <span class="skill-tag">Ubersuggest</span>
+                        <span class="skill-tag">Google Trends</span>
+                    </div>
+                </div>
+                
+                <div class="skill-category">
+                    <h3><i class="fas fa-code"></i> Technical Skills</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">HTML</span>
+                        <span class="skill-tag">CSS</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">Technical SEO</span>
+                        <span class="skill-tag">Website Optimization</span>
+                    </div>
+                </div>
+                
+                <div class="skill-category">
+                    <h3><i class="fas fa-chart-line"></i> SEO Specialties</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Keyword Research</span>
+                        <span class="skill-tag">On-page SEO</span>
+                        <span class="skill-tag">Content Optimization</span>
+                        <span class="skill-tag">Performance Analysis</span>
+                        <span class="skill-tag">SEO Audits</span>
+                    </div>
+                </div>
+                
+                <div class="skill-category">
+                    <h3><i class="fas fa-globe"></i> Languages</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Indonesian (Native)</span>
+                        <span class="skill-tag">English (Conversational)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="section section-white">
+        <div class="container">
+            <h2 class="section-title">Professional Experience</h2>
+            <div class="experience-timeline">
+                <div class="timeline-item">
+                    <div class="timeline-date">May 2025 – August 2025</div>
+                    <div class="timeline-title">SEO Content Writer Intern</div>
+                    <div class="timeline-company">Widya Matador</div>
+                    <ul class="timeline-achievements">
+                        <li>Optimized 4 articles per week using on-page SEO strategies, including meta tags, heading structures, and internal linking.</li>
+                        <li>Conducted in-depth keyword research with Ubersuggest and Google Trends to identify SEO opportunities in the fleet management system industry.</li>
+                        <li>Analyzed content performance with Google Analytics and Google Search Console to track organic traffic and ranking improvements.</li>
+                        <li>Performed technical SEO audits and provided recommendations to improve website performance.</li>
+                        <li>Collaborated with the marketing team to develop content strategies aligned with business objectives.</li>
+                    </ul>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-date">January 2024 – Present</div>
+                    <div class="timeline-title">Contributor Writer</div>
+                    <div class="timeline-company">Kompasiana</div>
+                    <ul class="timeline-achievements">
+                        <li>Applied SEO writing techniques to opinion, social, and educational articles with targeted keyword research.</li>
+                        <li>Optimized articles for search engines with a focus on user intent and readability score.</li>
+                        <li>Analyzed article performance using Google Analytics to understand user behavior and engagement metrics.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="section section-sage">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            <div class="education-card">
+                <h3>Bachelor of Informatics Engineering</h3>
+                <p>Dian Nuswantoro University (UDINUS)</p>
+                <div class="gpa">GPA: 3.70/4.00</div>
+                <p>2024 - Present</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="training" class="section section-white">
+        <div class="container">
+            <h2 class="section-title">Training & Certifications</h2>
+            <div class="training-grid">
+                <div class="training-card">
+                    <h3>SEO and Content Writing</h3>
+                    <div class="training-provider">MySkill • June 2024</div>
+                    <ul>
+                        <li>Learned keyword research techniques and competitive analysis for content strategy.</li>
+                        <li>Mastered SEO-friendly writing with a focus on user intent and search algorithms.</li>
+                        <li>Practiced implementation of meta tags, heading structures, and internal linking strategies.</li>
+                    </ul>
+                </div>
+                
+                <div class="training-card">
+                    <h3>Mini Course: Intro to Digital Marketing</h3>
+                    <div class="training-provider">RevoU • May 2024</div>
+                    <ul>
+                        <li>Understood the digital marketing ecosystem and the role of SEO in the marketing funnel.</li>
+                        <li>Introduced to analytics and tracking for measuring digital marketing performance.</li>
+                        <li>Gained knowledge of customer journey and conversion optimization basics.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Siti Rosidah Nurhanifah. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
